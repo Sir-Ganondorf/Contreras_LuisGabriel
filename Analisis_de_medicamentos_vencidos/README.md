@@ -75,7 +75,7 @@ Incluye como mínimo:
 
 ## Estructura del repositorio
 ```
-Contreras_LuisGabriel/
+Contreras_LuisGabriel/Analisis_de_medicamentos_vencidos/
 ├── README.md
 ├── data/
 │   ├── raw/              # datos descargados sin modificar (CSV)
